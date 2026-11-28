@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "740796167573",
+    "firebase_url": "https://mhtcet-cutoff-2019.firebaseio.com",
+    "project_id": "mhtcet-cutoff-2019",
+    "storage_bucket": "mhtcet-cutoff-2019.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:740796167573:android:cc5329c33d9d34427bf29c",
+        "android_client_info": {
+          "package_name": "com.techshastriedu.mhtcet2019"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "740796167573-5oc2hon8tm0a9o8lpr267r5v8i4keiu9.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.techshastriedu.mhtcet2019",
+            "certificate_hash": "83bc7bb0adf658075040382216a3f7088c46ed7b"
+          }
+        },
+        {
+          "client_id": "740796167573-89m090lics7oc3leh2p7emllqotsbvaf.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyD8dc5zucKV8QYQiw_cigOYwfkJ-IvPSJI"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "740796167573-89m090lics7oc3leh2p7emllqotsbvaf.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

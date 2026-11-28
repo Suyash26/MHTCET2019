@@ -1,0 +1,33 @@
+<resources>
+    <string name="app_name">MHTCET CutOff 2019-20</string>
+
+    <!-- TODO: Remove or change this placeholder text -->
+    <string name="hello_blank_fragment">Hello blank fragment</string>
+    <string name="select_colleges"><u>Select: Colleges</u></string>
+    <string name="select_courses"><u>Select: Courses</u></string>
+
+    <string name="BranchTable">Branch_Table</string>
+    <string name="SeatType">CategoryLevel_Table</string>
+    <string name="CategoryType">CategoryList_Table</string>
+    <string name="CollegeStatus">CollegeStatus_Table</string>
+    <string name="Colleges">Colleges_Table</string>
+    <string name="Universities">University_Table</string>
+
+    <string name="custom_search_college" ><u>Select a College</u></string>
+    <string name="custom_search_course" ><u>Select a Course</u></string>
+    <string name="custom_search_category" ><u>Select a Category</u></string>
+
+    <!-- for adding mobAdd -->
+    <string name="addAppId">ca-app-pub-4393730601633056~5778582625</string>
+    <string name="bannerId_frag_your_score">ca-app-pub-4393730601633056/4241854261</string>
+    <string name="bannerId_frag_search_guide">ca-app-pub-4393730601633056/2928772595</string>
+    <string name="bannerId_frag_custom_search">ca-app-pub-4393730601633056/5204061072</string>
+    <string name="bannerId_selection_colleges">ca-app-pub-4393730601633056/9582289787</string>
+    <string name="bannerId_selection_courses">ca-app-pub-4393730601633056/3806739997</string>
+    <string name="interstitial_filter_screen">ca-app-pub-4393730601633056/1180576659</string>
+    <string name="interstitial_result_your_score">ca-app-pub-4393730601633056/2825309740</string>
+    <string name="bannerId_result_your_score">ca-app-pub-4393730601633056/1703799763</string>
+
+
+
+</resources>
